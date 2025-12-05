@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dialled</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-dial">
+                <div class="dial-arc"></div>
+            </div>
+            <span class="logo-text">Dialled</span>
+        </div>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <button onclick="openTab('dashboard')">Dashboard</button>
+        <button onclick="openTab('projects')">Projects</button>
+        <button onclick="openTab('health')">Health</button>
+        <button onclick="openTab('fitness')">Fitness</button>
+        <button onclick="openTab('finance')">Finance</button>
+    </nav>
+
+    <!-- HEADER CONTENT SECTION -->
+    <div id = "dashboard" class="tab-content">
+
+        <div class="card">
+            <h3>To-Do List</h3>
+            <p>todos</p>
+        </div>
+
+        <div class="card">
+            <h3>Quick Stats</h3>
+            <p>Stats<p>
+        </div>
+
+        <div class="card">
+            <h3>Active Projects</h3>
+            <p>projs</p>
+        </div>
+
+    </div>
+
+    <!-- Finance Page -->
+    <div id = "finance" class = "tab-content" style = "display:none;">
+        <div class="card">
+        <h3>Yearly Savings Progress</h3>
+
+        <p>£<span id="savings-amount">0</span> / £20,000 (Due: 5th April 2026)</p>
+
+        <div class="progress-bar">
+            <div id="savings-progress" class="progress"></div>
+        </div>
+
+        <input type="number" id="savings-input" placeholder="Set amount (£)" />
+        <button onclick="setSavings()">Update</button>
+        </div>
+
+
+        
+
+    </div>
+
+
+
+</body>
+</html>
